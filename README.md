@@ -33,7 +33,6 @@ AllWebApps provides a simple way to save your favorite websites and open them di
 
 ## Download
 
-Get AllWebApps from its official itch.io page.
 
 <div align="center">
 
