@@ -8,14 +8,13 @@ A simple Android app that lets you save multiple websites and access them from o
 
 <br>
 
-<a href="https://pragal.itch.io/zenix">
+<a href="https://github.com/PragalBhandari/AllWebApps/releases/tag/Build">
   <img src="https://img.shields.io/badge/Download-Get%20AllWebApps-5865F2?style=for-the-badge&logo=android&logoColor=white" alt="Download AllWebApps">
 </a>
 
 <br><br>
 
 <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
-<img src="https://img.shields.io/badge/Downloads-itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="Available on itch.io">
 
 </div>
 
@@ -40,18 +39,16 @@ Get AllWebApps from its official itch.io page.
 
 ### Ready to get started?
 
-<a href="https://pragal.itch.io/zenix">
+<a href="https://github.com/PragalBhandari/AllWebApps/releases/tag/Build">
   <img src="https://img.shields.io/badge/Get%20AllWebApps-Download%20for%20Android-5865F2?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android">
 </a>
 
-<br>
-Downloads are hosted on itch.io.
 
 </div>
 
 ## Installation
 
-1. Visit the [official download page](https://pragal.itch.io/zenix).
+1. Visit the [official download page](https://github.com/PragalBhandari/AllWebApps/releases/tag/Build).
 2. Follow the access instructions on the page.
 3. Download the latest APK.
 4. Open the APK on your Android device.
